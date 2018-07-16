@@ -24,4 +24,4 @@ Represents a Vector3 in Lua.
 
 <br>  
 
-[Back to API Home](/../api-home)
+[Back to API Home](../api-home)

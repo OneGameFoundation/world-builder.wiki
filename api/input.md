@@ -12,3 +12,7 @@ A utility for detecting input commands in the game.
 | bool GetMouse ( int button ) | Checks if the mouse button was pressed or held down | 
 | bool GetMouseDown ( int button ) | Checks if the mouse button was recently pressed | 
 | bool GetMouseUp ( int button ) | Checks if the mouse button was recently released | 
+
+<br>  
+
+[Back to API Home](/../api-home)

@@ -13,3 +13,7 @@ Represents the player in the game.
 | position | vec3 | The player's current position | 
 | rotation | vec3 | The player's current rotation in world space |
 | scale | vec3 | The player's scale in world space |
+
+<br>  
+
+[Back to API Home](/../api-home)

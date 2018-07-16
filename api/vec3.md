@@ -21,3 +21,7 @@ Represents a Vector3 in Lua.
 | Name | Description |
 | -- | -- |  
 | vec3 Distance ( vec3 lhs, vec3 rhs ) | Finds the distance between the two points |
+
+<br>  
+
+[Back to API Home](/../api-home)

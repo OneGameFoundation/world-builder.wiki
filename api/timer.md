@@ -11,3 +11,7 @@ A utility for keeping track of time
 | bool isTimerRunning ( string name ) | Is a timer currently running? | 
 | StartTimer ( string name ) | Starts a new timer |
 | float StopTimer ( string name ) | Stops the timer and returns the elapsed time since it was started | 
+
+<br>  
+
+[Back to API Home](/../api-home)

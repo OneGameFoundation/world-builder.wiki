@@ -14,3 +14,7 @@ Represents a simple scoring system in Lua.
 | -- | -- | 
 | Clear () | Clears the scoreboard | 
 | Remove ( string scoreName ) | Removes a score from the scoreboard | 
+
+<br>  
+
+[Back to API Home](/../api-home)

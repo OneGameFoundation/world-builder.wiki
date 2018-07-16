@@ -17,3 +17,7 @@ A utility for defining a game state and various generic game functions.
 | FireEvent ( string eventName, DynValue value ) | Propagates an event to call on all Lua Scripts, with a value as a payload. This value can be of any type. | 
 | FireEventDelayed ( string eventName, float delay) | Propagates an event to all Lua scripts, after a defined delay | 
 | Message ( string message ) | Logs a message to the chat box ingame | 
+
+<br>  
+
+[Back to API Home](/../api-home)

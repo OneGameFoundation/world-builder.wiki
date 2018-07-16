@@ -24,3 +24,8 @@ The base representation of a spawnable object.
 | AddComponent(Type componentType, string name) | Adds a component to the entity and assigns a name for the component
 | AddScript(string script) | Adds a custom behavior to the entity. **Note** this will override any predefined script behavior on the entity. |
 | Call(string function) | Calls a function on the script |
+
+
+<br>  
+
+[Back to API Home](/../api-home)

@@ -11,3 +11,7 @@ A utility for finding assets and scripts in the game.
 | Item FindItem (string name) | Finds an item with a matching name or hex id | 
 | string FindScript (uint id) | Finds a predefined Lua script with a matching id | 
 | string FindScript (string name) | Finds a predefined Lua script with a matching name or hex id | 
+
+<br>  
+
+[Back to API Home](/../api-home)

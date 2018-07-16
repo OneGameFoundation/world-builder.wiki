@@ -16,4 +16,8 @@ A container of entities that the player can use or equip.
 | void Remove ( string name, int amount ) |  Removes an entity of a matching name with a specified amount from the inventory |
 | void Unequip ( Entity entity ) | Unequips an entity from the player | 
 | void UnequipFromBodySlot ( BodyPart bodyPart ) | Unequips an entity from a specified body part | 
-| void Use ( Entity entity ) | "Uses" an entity. (This is done by calling `onUse()` on the script )
+| void Use ( Entity entity ) | "Uses" an entity. (This is done by calling `onUse()` on the script ) | 
+
+<br>  
+
+[Back to API Home](/../api-home)

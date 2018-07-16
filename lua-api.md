@@ -2,18 +2,18 @@
 
 Below is a collection of exposed Lua calls.
 
-* [Anim](##Anim)
-* [Database](##Database)
-* [Entity](##Entity)
-* [Game](##Game)
-* [Input](##Input)
-* [Inventory](##Inventory)
-* [Item](##Item)
-* [Player](##Player)
-* [Score](##Score)
-* [SpawnManager](##SpawnManager)
-* [Timer](##Timer)
-* [Vec3](##Vec3)
+* [Anim](#anim)
+* [Database](#database)
+* [Entity](#entity)
+* [Game](#game)
+* [Input](#input)
+* [Inventory](#inventory)
+* [Item](#item)
+* [Player](#player)
+* [Score](#score)
+* [SpawnManager](#spawnManager)
+* [Timer](#timer)
+* [Vec3](#vec3)
 
 ## Anim 
 

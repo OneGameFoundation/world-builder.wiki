@@ -4,7 +4,7 @@ The OneGame World Builder is a sandbox game that was made in Unity.
 
 For Players:  
 
-Refer to the [Game Instructions](../Game-Instructions) page for more info.
+Refer to the [Game Instructions](Game-Instructions) page for more info.
 
 For Developers:
 * Install Unity 2018.1.6 or above. [You can download it here](https://unity3d.com/get-unity/download)

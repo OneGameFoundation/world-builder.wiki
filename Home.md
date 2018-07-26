@@ -1,4 +1,4 @@
-Welcome to the world-builder wiki!
+Welcome to the One Game world-builder wiki!
 
 This wiki contains basic information on how to setup and play the world builder.
 

@@ -7,4 +7,4 @@ This wiki contains basic information on how to setup and play the world builder.
     * [Lua Scripting](lua-scripting)
 * [Lua API](lua-api)
 
-Download The Demo here: https://github.com/OneGameFoundation/world-builder/releases/tag/Demo_v0.1.0
+**Download Demo Release here: https://github.com/OneGameFoundation/world-builder/releases/tag/Demo_v0.1.0**
